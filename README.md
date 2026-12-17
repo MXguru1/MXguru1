@@ -1,7 +1,7 @@
 [Duayne_Gregg_Resume_Master.docx](https://github.com/user-attachments/files/35055621/Duayne_Gregg_Resume_Master.docx)
 # Duayne Gregg — Web3 Security Researcher
 
-Independent vulnerability researcher working across the full protocol stack — Go consensus clients, Rust cryptographic libraries, Solidity — and building the tooling I hunt with. Sole director of [Sovereign Hive Pty Ltd](https://sovereignhivesecurity.com.au).
+Independent vulnerability researcher working across the full protocol stack — Go consensus clients, Rust cryptographic libraries, Solidity — and building the tooling I hunt with. Founder and owner of [Sovereign Hive](https://sovereignhivesecurity.com.au).
 
 Hervey Bay, QLD, Australia (UTC+10) · Remote · [duaynegregg@sovereignhivesecurity.com.au](mailto:duaynegregg@sovereignhivesecurity.com.au) · [LinkedIn](https://linkedin.com/in/duayne-gregg-44b35840b)
 
@@ -9,7 +9,7 @@ Hervey Bay, QLD, Australia (UTC+10) · Remote · [duaynegregg@sovereignhivesecur
 
 ## Findings
 
-All findings were reported through the target's disclosure programme with a working proof-of-concept and a proposed fix. **Mechanism-level detail is withheld here until each issue is patched or the programme permits publication** — that's what responsible disclosure means. Full reports, PoCs and reproduction steps are available to hiring teams on request.
+All findings were reported through the target's disclosure programme with a working proof-of-concept and a proposed fix. **Mechanism-level detail is withheld here until each issue is patched or the programme permits publication** — that's what responsible disclosure means.
 
 I report findings through HackenProof and directly to vendors. I'll publish details once each issue is fixed and cleared for disclosure.
 
