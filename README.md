@@ -1,7 +1,7 @@
 [Duayne_Gregg_Resume_Master.docx](https://github.com/user-attachments/files/35055621/Duayne_Gregg_Resume_Master.docx)
 # Duayne Gregg — Web3 Security Researcher
 
-Independent vulnerability researcher working across the full protocol stack — Go consensus clients, Rust cryptographic libraries, Solidity — and building the tooling I hunt with. Sole director of [Sovereign Hive Pty Ltd](https://sovereignhivesecurity.com.au). Approved under Anthropic's Cyber Verification Program.
+Independent vulnerability researcher working across the full protocol stack — Go consensus clients, Rust cryptographic libraries, Solidity — and building the tooling I hunt with. Sole director of [Sovereign Hive Pty Ltd](https://sovereignhivesecurity.com.au).
 
 Hervey Bay, QLD, Australia (UTC+10) · Remote · [duaynegregg@sovereignhivesecurity.com.au](mailto:duaynegregg@sovereignhivesecurity.com.au) · [LinkedIn](https://linkedin.com/in/duayne-gregg-44b35840b)
 
